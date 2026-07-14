@@ -1,0 +1,6 @@
+/app/Config/local.php
+/storage/keys/*.pem
+/storage/logs/*.log
+/storage/*.xlsx
+.DS_Store
+Thumbs.db

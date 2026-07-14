@@ -1,0 +1,16 @@
+<?php
+
+return [
+    'app' => [
+        'environment' => 'development',
+        'debug' => true,
+    ],
+    'database' => [
+        // Cambia a 127.1.1.1 si ese es el host exigido por tu laboratorio.
+        'host' => '127.0.0.1',
+        'port' => 3306,
+        'name' => 'itech_contrataciones',
+        'user' => 'root',
+        'password' => '',
+    ],
+];
